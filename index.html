@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090909">
+<meta name="description" content="Black Russia Perm — новости, состав и информация о семье.">
+<title>BLACK RUSSIA PERM</title>
+<style>
+:root{--red:#f32935;--red2:#a80e19;--bg:#080809;--panel:#111113;--muted:#a4a4aa;--line:rgba(255,255,255,.09)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:#fff;font-family:Inter,Arial,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 75% 5%,rgba(243,41,53,.16),transparent 35%),radial-gradient(ellipse at 10% 45%,rgba(168,14,25,.1),transparent 35%)}
+a{color:inherit;text-decoration:none}
+.container{width:min(1160px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(8,8,9,.82);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-weight:950;letter-spacing:1.5px;font-size:18px}
+.logo span{color:var(--red)}
+.navlinks{display:flex;gap:26px;color:#c9c9ce;font-size:13px}
+.navlinks a:hover{color:#fff}
+.menu{display:none;background:none;border:1px solid var(--line);color:white;padding:10px 13px;border-radius:10px}
+.hero{min-height:640px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:30px;padding:70px 0 90px}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;color:#ff737a;font-size:11px;letter-spacing:2.5px;font-weight:800;text-transform:uppercase}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--red);box-shadow:0 0 15px var(--red);animation:pulse 1.8s infinite}
+h1{font-size:clamp(48px,7vw,88px);line-height:.91;margin:22px 0;font-weight:1000;letter-spacing:-3px}
+h1 span{display:block;color:var(--red);text-shadow:0 0 35px rgba(243,41,53,.3)}
+.hero p{color:var(--muted);max-width:480px;line-height:1.8;font-size:15px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 21px;border-radius:9px;font-weight:800;font-size:13px;transition:.25s;cursor:pointer}
+.btn-primary{background:var(--red);box-shadow:0 8px 30px rgba(243,41,53,.2)}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 12px 35px rgba(243,41,53,.4)}
+.btn-ghost{border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.03)}
+.btn-ghost:hover{border-color:var(--red);background:rgba(243,41,53,.08)}
+.hero-art{position:relative;min-height:420px;display:grid;place-items:center}
+.orbit{position:absolute;width:min(400px,90%);aspect-ratio:1;border:1px solid rgba(243,41,53,.22);border-radius:50%;animation:spin 30s linear infinite}
+.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid rgba(243,41,53,.12);border-radius:50%;inset:12%}
+.orbit:after{inset:25%}
+.emblem{width:245px;height:245px;display:grid;place-items:center;clip-path:polygon(50% 0,92% 18%,85% 75%,50% 100%,15% 75%,8% 18%);background:linear-gradient(145deg,#ff454f,#790812 75%);filter:drop-shadow(0 0 35px rgba(243,41,53,.35));animation:float 4s ease-in-out infinite}
+.emblem b{font-size:100px;font-weight:1000;text-shadow:0 5px 25px rgba(0,0,0,.4)}
+.art-label{position:absolute;bottom:15px;right:5%;padding:14px 18px;background:rgba(17,17,19,.85);border:1px solid var(--line);border-left:3px solid var(--red);font-size:11px;letter-spacing:1.8px;font-weight:800}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:-35px;position:relative}
+.stat{background:linear-gradient(135deg,#151517,#0d0d0f);border:1px solid var(--line);border-radius:13px;padding:22px}
+.stat strong{display:block;font-size:27px;color:var(--red);margin-bottom:7px}
+.stat span{font-size:11px;color:var(--muted);letter-spacing:1.3px;text-transform:uppercase}
+section{padding:95px 0}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:32px}
+.kicker{color:var(--red);font-size:11px;letter-spacing:2px;font-weight:900;text-transform:uppercase}
+h2{font-size:clamp(30px,4vw,48px);letter-spacing:-1.5px;margin:12px 0 0}
+.section-head p{color:var(--muted);font-size:13px;max-width:360px;line-height:1.7;margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:linear-gradient(145deg,#151517,#0d0d0f);border:1px solid var(--line);border-radius:15px;padding:24px;transition:.25s;position:relative;overflow:hidden}
+.card:hover{transform:translateY(-5px);border-color:rgba(243,41,53,.45)}
+.card:after{content:"";position:absolute;width:100px;height:100px;right:-45px;top:-45px;background:rgba(243,41,53,.08);filter:blur(20px)}
+.avatar{width:56px;height:56px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(135deg,#f32935,#640811);font-size:22px;font-weight:900;margin-bottom:18px}
+.name{font-weight:900;font-size:18px}
+.rank{display:inline-block;margin-top:9px;color:#ff747b;background:rgba(243,41,53,.1);border:1px solid rgba(243,41,53,.18);padding:6px 9px;border-radius:5px;font-size:10px;letter-spacing:1px;font-weight:800}
+.card small{display:block;color:var(--muted);margin-top:13px;font-size:12px}
+.news-card{padding:0}
+.news-image{height:150px;background:linear-gradient(135deg,#321014,#151517 65%);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.13);font-size:56px;font-weight:1000;letter-spacing:4px}
+.news-body{padding:23px}
+.news-date{font-size:10px;color:var(--red);letter-spacing:1.5px;font-weight:900}
+.news-body h3{margin:12px 0;font-size:18px}
+.news-body p{color:var(--muted);font-size:13px;line-height:1.7;margin:0}
+.server{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:stretch}
+.server-panel{background:linear-gradient(145deg,#171719,#0c0c0e);border:1px solid var(--line);border-radius:17px;padding:30px}
+.server-panel h3{font-size:24px;margin:0 0 12px}
+.server-panel p{color:var(--muted);line-height:1.8;font-size:14px}
+.info-row{display:flex;justify-content:space-between;gap:20px;padding:16px 0;border-bottom:1px solid var(--line);font-size:13px}
+.info-row span{color:var(--muted)}
+.join{margin:35px 0 80px;border:1px solid rgba(243,41,53,.3);border-radius:18px;padding:45px;background:radial-gradient(ellipse at 80% 10%,rgba(243,41,53,.18),transparent 45%),#111113;display:flex;align-items:center;justify-content:space-between;gap:25px}
+.join h2{margin:0 0 10px}
+.join p{color:var(--muted);margin:0;line-height:1.7}
+footer{border-top:1px solid var(--line);padding:25px 0;color:#777;font-size:11px}
+.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:none}
+@keyframes pulse{50%{opacity:.35;box-shadow:0 0 4px var(--red)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes float{50%{transform:translateY(-12px)}}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding:65px 0 75px;min-height:auto}.hero-art{min-height:330px}.emblem{width:190px;height:190px}.emblem b{font-size:78px}.stats{margin-top:0}.grid{grid-template-columns:repeat(2,1fr)}.server{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column}.join{padding:30px;flex-direction:column;align-items:start}}
+@media(max-width:560px){.container{width:min(100% - 28px,1160px)}.nav{height:66px}.navlinks{display:none;position:absolute;top:66px;left:0;right:0;background:#0c0c0e;padding:20px;flex-direction:column;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.menu{display:block}.logo{font-size:15px}.hero{padding-top:48px}h1{letter-spacing:-2px;font-size:55px}.hero-art{min-height:280px}.orbit{width:270px}.emblem{width:160px;height:160px}.emblem b{font-size:65px}.art-label{right:0;bottom:0}.stats{gap:8px}.stat{padding:14px 11px}.stat strong{font-size:22px}.stat span{font-size:9px;letter-spacing:.7px}.grid{grid-template-columns:1fr}.card{padding:20px}section{padding:70px 0}.join{margin-bottom:55px}.join .btn{width:100%}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a class="logo" href="#home">BLACK RUSSIA <span>PERM</span></a>
+    <nav class="navlinks" id="navlinks">
+      <a href="#members">Участники</a><a href="#news">Новости</a><a href="#server">Сервер</a><a href="#join">Вступить</a>
+    </nav>
+    <button class="menu" id="menu" aria-label="Открыть меню">☰</button>
+  </div>
+</header>
+<main id="home">
+  <div class="container">
+    <section class="hero">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="dot"></span> Игровое сообщество · Perm</div>
+        <h1>BLACK<br><span>RUSSIA</span> PERM</h1>
+        <p>Добро пожаловать в наше игровое сообщество. Здесь встречаются активные игроки, командный дух и стремление к новым достижениям.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#join">Вступить в семью <span>↗</span></a>
+          <a class="btn btn-ghost" href="#members">Наш состав ↓</a>
+        </div>
+      </div>
+      <div class="hero-art reveal">
+        <div class="orbit"></div><div class="emblem"><b>Р</b></div>
+        <div class="art-label">PERM SERVER · COMMUNITY</div>
+      </div>
+    </section>
+    <div class="stats reveal">
+      <div class="stat"><strong>PERM</strong><span>Игровой сервер</span></div>
+      <div class="stat"><strong>24/7</strong><span>На связи</span></div>
+      <div class="stat"><strong>TEAM</strong><span>Одна команда</span></div>
+    </div>
+  </div>
+
+  <section id="members">
+    <div class="container">
+      <div class="section-head reveal"><div><div class="kicker">Наша команда</div><h2>Участники и ранги</h2></div><p>Знакомься с составом сообщества. Имена и должности можно изменить в коде сайта.</p></div>
+      <div class="grid">
+        <article class="card reveal"><div class="avatar">L</div><div class="name">Leader Name</div><div class="rank">ЛИДЕР</div><small>Руководство семьи</small></article>
+        <article class="card reveal"><div class="avatar">D</div><div class="name">Deputy Name</div><div class="rank">ЗАМЕСТИТЕЛЬ</div><small>Помощь лидеру</small></article>
+        <article class="card reveal"><div class="avatar">M</div><div class="name">Member Name</div><div class="rank">УЧАСТНИК</div><small>Активный состав</small></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="container">
+      <div class="section-head reveal"><div><div class="kicker">Что нового</div><h2>Новости и обновления</h2></div><p>Публикуй здесь важные события, наборы, изменения и достижения.</p></div>
+      <div class="grid">
+        <article class="card news-card reveal"><div class="news-image">NEWS 01</div><div class="news-body"><div class="news-date">НОВОСТЬ · 01</div><h3>Открыт набор в семью</h3><p>Мы ищем активных игроков, готовых развиваться вместе с командой. Подробности — по кнопке вступления.</p></div></article>
+        <article class="card news-card reveal"><div class="news-image">UPDATE</div><div class="news-body"><div class="news-date">ОБНОВЛЕНИЕ</div><h3>Обновление сайта</h3><p>Добавлены страницы состава, информация о сервере и удобная мобильная версия.</p></div></article>
+        <article class="card news-card reveal"><div class="news-image">EVENT</div><div class="news-body"><div class="news-date">СОБЫТИЕ</div><h3>Следи за новостями</h3><p>Здесь появятся ближайшие мероприятия, семейные активности и важные объявления.</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="server">
+    <div class="container">
+      <div class="section-head reveal"><div><div class="kicker">Подробности</div><h2>Информация о сервере</h2></div></div>
+      <div class="server">
+        <div class="server-panel reveal"><h3>BLACK RUSSIA</h3><p>Игровое сообщество на сервере Perm. Объединяем игроков, делимся новостями и развиваемся вместе.</p><div class="info-row"><span>Сервер</span><strong>Perm</strong></div><div class="info-row"><span>Игра</span><strong>BLACK RUSSIA</strong></div><div class="info-row"><span>Сообщество</span><strong>Игроки Perm</strong></div></div>
+        <div class="server-panel reveal"><h3>Наша цель</h3><p>Создать дружную команду, где каждый участник может проявить себя, найти товарищей и получить яркие игровые впечатления.</p><div class="info-row"><span>Командная игра</span><strong>✓</strong></div><div class="info-row"><span>Активность</span><strong>✓</strong></div><div class="info-row"><span>Развитие</span><strong>✓</strong></div></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="container" id="join">
+    <div class="join reveal"><div><div class="kicker">Стань частью команды</div><h2>Готов вступить?</h2><p>Свяжись с руководством и узнай, как присоединиться к семье.</p></div><a class="btn btn-primary" href="https://t.me/metamusi" target="_blank" rel="noopener">Подать заявку ↗</a></div>
+  </div>
+</main>
+<footer><div class="container footer-inner"><span>© <span id="year"></span> BLACK RUSSIA PERM</span><span>Неофициальное игровое сообщество</span></div></footer>
+<script>
+const menu=document.getElementById('menu'),nav=document.getElementById('navlinks');
+menu.addEventListener('click',()=>nav.classList.toggle('open'));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+document.getElementById('year').textContent=new Date().getFullYear();
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
